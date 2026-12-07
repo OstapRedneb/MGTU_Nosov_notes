@@ -1,0 +1,24 @@
+{
+  "items": {
+    "/": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "README.md"
+      ]
+    },
+    "README.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796643338054,
+      "mtime": 1796643507322
+    }
+  },
+  "showHidden": false,
+  "hidePatterns": [],
+  "newItemPlacement": "top",
+  "copyPlacement": "above",
+  "persistOrderOnCreateDelete": true,
+  "debugMode": false
+}
