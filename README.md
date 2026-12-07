@@ -11,7 +11,8 @@
 
 ### Windows
 
-1. Скачайте установщик: **[RELEASE.zip](https://github.com/OstapRedneb/MGTU_Nosov_notes/archive/refs/heads/RELEASE.zip)**
+1. Скачайте установщик: **[MGTU_Nosov_notes_installer_windows.zip](https://github.com/OstapRedneb/MGTU_Nosov_notes/releases/latest/download/MGTU_Nosov_notes_installer_windows.zip)**
+   (он же лежит справа на странице репозитория в разделе **Releases**)
 2. Откройте скачанный архив → правой кнопкой → **«Извлечь всё…»** → **«Извлечь»**.
 3. В распакованной папке дважды щёлкните **`install.bat`**.
    - Если появилось синее окно **«Windows защитил ваш компьютер»** — нажмите **«Подробнее»** → **«Выполнить в любом случае»**.
